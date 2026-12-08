@@ -6,9 +6,11 @@ This repository holds the supplementary material of a paper under double-blind r
 
 | Path | Content |
 | --- | --- |
-| `data/Matriz_Auditoria_VRET_ARET_70Estudos.xlsx` | Dashboard; PRISMA flow per search cycle; screening of the update cycle; PICOC, criteria and search strings; log of the IEEE/ACM illustrative sample; matrix of the 70 primary studies; quality scores (Qi); per-criterion AQ1–AQ9 scores of the update cycle; blank 14-item checklist with coding rules. |
+| `data/Matriz_Auditoria_VRET_ARET_70Estudos.xlsx` | Dashboard; PRISMA flow per search cycle; screening of the update cycle; PICOC, criteria and search strings; coverage check of non-randomized studies; log of the IEEE/ACM illustrative sample; matrix of the 70 primary studies; quality scores (Qi); per-criterion AQ1–AQ9 scores of the update cycle; blank 14-item checklist with coding rules. |
 | `data/consulta_undermind_ciclo_atualizacao.md` | Exact text of the update-cycle query submitted to the assisted search engine, run date (8 Dec 2026) and note on non-determinism. |
 | `data/triagem_ciclo_atualizacao.csv` | The 75 records of the update cycle (74 from the assisted search, 1 from snowballing) with decision and reason. |
+| `data/consulta_cobertura_nao_randomizados.md` | Exact text, date and result of the coverage search for non-randomized studies, with the screening categories. |
+| `data/cobertura_nao_randomizados.csv` | The 76 records of the coverage search with DOI, category (A in corpus, B eligible and missing, C uncertain, D ineligible), reason and corpus ID. |
 | `checklist/Codificacao_Checklist_VRET_ARET.xlsx` | Per-study coding of the 14-item checklist (R/P/N) for the 54 studies with full text, evidence locator, QP2/QP4 variables, coding rules, the earlier second pass, the E-IA audit output, adjudication and agreement statistics, and the recall check against a 2025 review. |
 | `checklist/codificacao_checklist.csv` | Same coding in plain CSV (54 studies, final codes after audit). |
 | `checklist/segunda_passagem.csv` | Raw codes of the earlier second pass (8 studies x 14 items, v5). |
@@ -21,6 +23,7 @@ This repository holds the supplementary material of a paper under double-blind r
 - **Base cycle (21 Aug 2026):** Europe PMC and Crossref; studies E01–E31.
 - **Illustrative sample (7 Dec 2026):** non-systematic search of IEEE/ACM records; studies E32–E34, reported only as an illustration.
 - **Update cycle (8 Dec 2026):** randomized trials only, searched with an AI-assisted academic search engine (Undermind; aggregated index including Semantic Scholar and PubMed) plus snowballing from the trial lists of Arnfred et al. 2023 and Cheng et al. 2025; studies E35–E70. On its own, this search retrieved 15 of the 16 eligible trial reports of Cheng et al. 2025; the 16th came from snowballing.
+- **Coverage check (8 Dec 2026):** a separate assisted search for non-randomized treatment studies (76 records) found 45 eligible ones, of which only 6 are in the corpus (13.3%); 39 are missing, 19 records are uncertain and 9 are ineligible. The missing studies were not added or coded, so the share of randomized trials and all other frequencies describe the corpus, not the field. The search itself retrieved only 6 of the 10 non-randomized studies of the corpus, so 13.3% is an upper bound.
 
 ## Coding
 
