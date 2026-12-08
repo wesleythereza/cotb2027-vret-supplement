@@ -27,7 +27,7 @@ This repository holds the supplementary material of a paper under double-blind r
 
 ## Coding
 
-- **Scope of the technical-reporting analysis:** randomized trials (60 of 70 studies; 45 of the 54 full texts). Non-randomized studies were not searched systematically; the coverage check found 39 eligible ones missing, which were left out of scope. No frequency in the paper applies to non-randomized studies. Restricted to the 45 trials, the counts of R in C03, C05, C08, C13 and C14 do not change.
+- **Scope of the technical-reporting analysis:** randomized trials (60 of 70 studies; 45 of the 54 full texts). Non-randomized studies were not searched systematically; the coverage check found 39 eligible ones missing, which were left out of scope. No frequency in the paper applies to non-randomized studies. Restricted to the 45 trials, the counts of R in C03, C05, C08, C13 and C14 do not change (C13: 7 in both).
 
 - Full text was obtained for 54 of the 70 studies (E60 added on 8 Dec 2026 from an open-access version); the other 16 enter the mapping of conditions, technologies and outcomes but not the checklist.
 - Checklist items and AQ1–AQ9 were coded by a large language model (Claude Opus 5.5, Anthropic; model id `claude-opus-5-5`) from the full texts, with an evidence locator per item and the explicit rules in the `Regras` sheet. Screening and per-criterion scoring of the update cycle were assisted by the same model.
@@ -35,7 +35,15 @@ This repository holds the supplementary material of a paper under double-blind r
   - 8-study sample, 14 items (112 decisions): 70.5% raw agreement (Cohen's kappa = 0.56); 83.9% after cross-critique (kappa = 0.76).
   - C03, C08, C13 and C14 in the 53 full texts (212 decisions): 79.2% raw agreement (kappa = 0.57).
   - Remaining divergences were adjudicated against the rule and the quoted evidence; 33 codes changed (mainly nominal refresh rates in C08: N to P). E60 was coded only by the E-IA.
-- All steps (coding, audit, adjudication) are automated. There was no item-by-item human verification; the kappa values are agreement between models, not inter-rater agreement between humans. The adjudication files list the divergences that should be checked first by human coders.
+- **Double AI check of the 45 adjudicated codes (v9, 8 Dec 2026)** — the 44 E-IA divergences plus the Mas19 C13 re-reading (`checklist/evaluator/dupla_conferencia_IA.csv`, sheet `Dupla_conferencia_IA`):
+  - Pass 1: Claude Opus 5.5, re-reading the full texts with access to the adjudicated codes.
+  - Pass 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), blind to all codes and to pass 1, with the same rules.
+  - In the 39 codes with full text in both passes: 94.9% agreement (kappa = 0.90). Pass 1 vs adjudication: 87.2% (kappa = 0.75); pass 2 vs adjudication: 82.1% (kappa = 0.65).
+  - The 2 pass-1/pass-2 disagreements (Mil19 C13, Jur24 C03) were resolved against the rule by Claude Opus 5.5.
+  - 6 codes changed: Kah23 C03 N to P; Kah23 C13 N to P; Mil19 C13 N to P; Bei21 C13 P to N; Kim22 C13 N to P; Bun25 C13 P to R. Table 3 is now C03 5/21/28 and C13 7/12/35 (n = 54); for the 45 trials, C03 5/17/23 and C13 7/10/28.
+  - 6 codes (Lin19 C03, Guj19 C03, Ree21 C08, Min18 C08, Mes25 C08, Mes25 C13) had no accessible full text in either pass and keep the adjudicated code.
+  - The Mil19 C13 quote was found only by pass 2 and was not re-verified by pass 1.
+- All steps (coding, audit, adjudication, double check) are automated. There was no item-by-item human verification; the kappa values are agreement between models, not inter-rater agreement between humans. The double AI check does not replace human double coding.
 - The list of records excluded by the lexical pre-screen of the base cycle is not available, so false negatives of that step could not be estimated by sampling.
 - In the base cycle, screening, extraction and Qi scoring were done by a single reviewer, and only the Qi total was recorded (including E02, whose full text was not available for the checklist).
 - CSV legend: `C01`–`C14` checklist items; `HMD` device; `conteudo` content type; `DoF` degrees of freedom as stated; `conducao` delivery mode; `SSQ`, `presenca`, `SUS`, `BAT` = instrument used (S/N); `diagnostico` = clinical diagnosis required (S), not required (N) or inclusion by scale screening (rastreio).

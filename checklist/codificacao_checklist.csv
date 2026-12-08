@@ -4,7 +4,7 @@ E03,Lin19,R,P,P,R,P,P,P,N,R,N,P,P,N,R,Samsung Gear VR,360,NR,hibrida,N,N,N,N,ras
 E04,Ree21,R,P,N,R,P,R,N,P,R,N,P,P,N,P,Samsung Gear VR,360,NR,terapeuta,N,S,N,N,rastreio
 E05,Zai21,P,R,R,P,P,R,R,P,R,P,R,R,N,N,Pico Goblin,360,3DoF,autoguiada,S,S,N,N,S
 E06,Rub21,P,P,P,N,P,P,P,N,P,P,N,N,N,R,Oculus Rift DK2,360,NR,terapeuta,N,N,N,N,S
-E07,Kah23,P,P,N,N,P,P,P,N,R,N,P,P,N,P,Oculus Quest 1,NR,NR,autoguiada,N,N,N,N,N
+E07,Kah23,P,P,P,N,P,P,P,N,R,N,P,P,P,P,Oculus Quest 1,NR,NR,autoguiada,N,N,N,N,N
 E08,Gor23,R,R,N,P,P,R,P,P,R,P,P,P,N,N,HTC Vive Pro,180 video,NR,automatizada,N,N,N,S,N
 E09,Pre24,R,R,N,R,P,P,P,N,R,P,P,P,N,N,Samsung Gear VR,3D,NR,autoguiada,N,S,N,N,N
 E10,Arn25,P,R,N,N,N,P,N,N,P,N,P,P,R,P,Oculus Go,360,NR,terapeuta,S,N,N,N,S
@@ -15,7 +15,7 @@ E14,Guo25,P,P,N,P,N,P,N,N,P,N,N,P,P,N,nao nomeado,NR,NR,terapeuta,N,N,N,S,S
 E15,Bre26,P,R,P,R,N,P,N,N,R,N,N,P,R,P,Samsung Gear VR,360,NR,terapeuta,N,N,N,N,S
 E16,Bot16,P,R,N,N,P,P,P,N,P,N,P,P,N,P,5DT / Vuzix,RA,NR,terapeuta,N,N,N,S,S
 E17,Min18,R,R,R,R,P,R,P,P,R,N,P,P,N,N,Oculus Rift DK1,video estereo,3DoF,supervisionada,N,N,N,S,rastreio
-E18,Mil19,R,P,P,R,P,R,R,N,R,N,R,P,N,R,Samsung Gear VR,NR,NR,hibrida,N,S,N,S,S
+E18,Mil19,R,P,P,R,P,R,R,N,R,N,R,P,P,R,Samsung Gear VR,NR,NR,hibrida,N,S,N,S,S
 E19,Zim21,R,N,P,R,R,P,R,N,R,P,R,P,R,P,smartphone sem HMD,RA,NR,autoguiada,N,S,N,S,N
 E20,Roe23,P,P,N,N,P,P,N,N,R,N,N,N,N,P,eMagin Z800 / Oculus Rift DK2,3D,NR,terapeuta,N,N,N,S,S
 E21,Jur24,R,P,P,R,P,P,P,N,R,N,R,R,N,R,Lenovo Phab 2 Pro,RA,NR,terapeuta,S,S,S,S,S
@@ -33,12 +33,12 @@ E32,Ant20,R,P,N,N,P,P,R,N,P,R,P,N,N,N,HTC Vive / Oculus Rift,3D,NR,autoguiada,N,
 E33,Ale20,P,P,P,N,P,P,R,N,P,N,P,P,P,N,HTC Vive,3D,NR,participante,N,N,N,N,N
 E34,Mon24,P,P,P,N,N,P,R,N,R,P,P,P,N,N,Meta Quest 2,3D,NR,hibrida,N,N,N,N,N
 ,Alv21,P,P,N,R,N,P,N,N,P,N,N,N,N,N,VisualStim,NR,NR,terapeuta,N,N,N,N,S
-,Bei21,R,P,N,N,P,R,R,N,N,N,N,N,P,N,iPad,3D,NR,hibrida,N,N,N,S,S
-,Kim22,R,P,N,R,N,R,R,N,R,N,N,N,N,N,Samsung Gear VR + Galaxy S6,360,NR,autoguiada,N,N,N,N,S
+,Bei21,R,P,N,N,P,R,R,N,N,N,N,N,N,N,iPad,3D,NR,hibrida,N,N,N,S,S
+,Kim22,R,P,N,R,N,R,R,N,R,N,N,N,P,N,Samsung Gear VR + Galaxy S6,360,NR,autoguiada,N,N,N,N,S
 ,Ste22,R,R,R,R,P,R,R,P,P,P,N,R,N,P,HTC Vive,3D,6DoF,hibrida,S,N,N,N,S
 ,Fre26,P,P,N,N,P,R,N,N,R,P,P,R,P,P,Meta Quest 3,3D,NR,hibrida,N,N,N,S,N
 ,Ors25,R,R,R,R,N,R,R,N,P,N,N,P,R,P,Oculus Go,360,3DoF,terapeuta,N,N,N,N,S
-,Bun25,P,P,N,N,P,R,R,N,R,N,R,R,P,P,Meta Quest 2,3D,NR,terapeuta,N,S,S,N,rastreio
+,Bun25,P,P,N,N,P,R,R,N,R,N,R,R,R,P,Meta Quest 2,3D,NR,terapeuta,N,S,S,N,rastreio
 ,Kan25,R,R,P,N,N,R,R,N,R,P,N,R,N,P,G04VR,360,NR,autoguiada,S,N,N,N,rastreio
 ,Mas19,P,N,N,N,N,R,P,N,R,N,N,N,P,P,Blue Room,3D,NR,terapeuta,N,N,N,N,S
 ,Ebr25,N,N,N,N,P,P,N,N,P,N,N,N,P,P,NR,NR,NR,terapeuta,N,N,N,N,S
