@@ -7,10 +7,14 @@ This repository holds the supplementary material of a paper under double-blind r
 | Path | Content |
 | --- | --- |
 | `data/Matriz_Auditoria_VRET_ARET_70Estudos.xlsx` | Dashboard; PRISMA flow per search cycle; screening of the update cycle; PICOC, criteria and search strings; log of the IEEE/ACM illustrative sample; matrix of the 70 primary studies; quality scores (Qi); per-criterion AQ1–AQ9 scores of the update cycle; blank 14-item checklist with coding rules. |
+| `data/consulta_undermind_ciclo_atualizacao.md` | Exact text of the update-cycle query submitted to the assisted search engine, run date (8 Dec 2026) and note on non-determinism. |
 | `data/triagem_ciclo_atualizacao.csv` | The 75 records of the update cycle (74 from the assisted search, 1 from snowballing) with decision and reason. |
-| `checklist/Codificacao_Checklist_VRET_ARET.xlsx` | Per-study coding of the 14-item checklist (R/P/N) for the 53 studies with full text, evidence locator, QP2/QP4 variables, coding rules, the second coding pass with adjudication, and the recall check against a 2025 review. |
-| `checklist/codificacao_checklist.csv` | Same coding in plain CSV (53 studies). |
-| `checklist/segunda_passagem.csv` | Raw codes of the independent second pass (8 studies x 14 items). |
+| `checklist/Codificacao_Checklist_VRET_ARET.xlsx` | Per-study coding of the 14-item checklist (R/P/N) for the 54 studies with full text, evidence locator, QP2/QP4 variables, coding rules, the earlier second pass, the E-IA audit output, adjudication and agreement statistics, and the recall check against a 2025 review. |
+| `checklist/codificacao_checklist.csv` | Same coding in plain CSV (54 studies, final codes after audit). |
+| `checklist/segunda_passagem.csv` | Raw codes of the earlier second pass (8 studies x 14 items, v5). |
+| `checklist/evaluator/PROTOCOLO_AVALIADOR_E-IA.md` | Protocol of the automated evaluator E-IA and the literature it is based on. |
+| `checklist/evaluator/eia_resultados.csv` | Raw E-IA output: code and verbatim quote per item, per reading round. |
+| `checklist/evaluator/adjudicacao_*.csv` | Divergences between E-IA and the original coding, final code, method (cross-critique, rule, unresolved) and justification. |
 
 ## Search cycles
 
@@ -20,11 +24,15 @@ This repository holds the supplementary material of a paper under double-blind r
 
 ## Coding
 
-- Full text was obtained for 53 of the 70 studies; the other 17 enter the mapping of conditions, technologies and outcomes but not the checklist.
+- Full text was obtained for 54 of the 70 studies (E60 added on 8 Dec 2026 from an open-access version); the other 16 enter the mapping of conditions, technologies and outcomes but not the checklist.
 - Checklist items and AQ1–AQ9 were coded by a large language model from the full texts, with an evidence locator per item and the explicit rules in the `Regras` sheet.
-- An independent second pass (another model instance with a different prompt, same rules) on 8 studies (112 decisions) agreed on 69.6% of decisions (Cohen's kappa = 0.54); no disagreement was between R and N, and neither pass coded C08 as R. Disagreements were adjudicated against the evidence and the rules.
-- Both passes are automated. There was no item-by-item human verification, and the agreement above is not inter-rater agreement between humans.
-- In the base cycle, screening, extraction and Qi scoring were done by a single reviewer, and only the Qi total was recorded.
+- The coding was audited by an independent automated evaluator (E-IA; see `checklist/evaluator/`), designed after studies of LLM-based data extraction (Khan et al. 2025, JAMIA; Gartlehner et al. 2024 and 2025). Each study was re-read from the full text without access to the original codes, with anchor-term search, a mandatory verbatim quote for every R or P, N by default, and cross-critique of disagreements.
+  - 8-study sample, 14 items (112 decisions): 70.5% raw agreement (Cohen's kappa = 0.56); 83.9% after cross-critique (kappa = 0.76).
+  - C03, C08, C13 and C14 in the 53 full texts (212 decisions): 79.2% raw agreement (kappa = 0.57).
+  - Remaining divergences were adjudicated against the rule and the quoted evidence; 33 codes changed (mainly nominal refresh rates in C08: N to P). E60 was coded only by the E-IA.
+- All steps (coding, audit, adjudication) are automated. There was no item-by-item human verification; the kappa values are agreement between models, not inter-rater agreement between humans. The adjudication files list the divergences that should be checked first by human coders.
+- The list of records excluded by the lexical pre-screen of the base cycle is not available, so false negatives of that step could not be estimated by sampling.
+- In the base cycle, screening, extraction and Qi scoring were done by a single reviewer, and only the Qi total was recorded (including E02, whose full text was not available for the checklist).
 - CSV legend: `C01`–`C14` checklist items; `HMD` device; `conteudo` content type; `DoF` degrees of freedom as stated; `conducao` delivery mode; `SSQ`, `presenca`, `SUS`, `BAT` = instrument used (S/N); `diagnostico` = clinical diagnosis required (S), not required (N) or inclusion by scale screening (rastreio).
 
 ## License

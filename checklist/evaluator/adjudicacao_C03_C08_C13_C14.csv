@@ -1,0 +1,46 @@
+cite,item,modelo,avaliador,final,metodo,justificativa
+Bou17,C13,N,P,N,regra,"confidencialidade citada como vantagem da RV, não como proteção de dados do estudo"
+Lin19,C03,P,N,P,citacao,smartphone com giroscópio exigido; conteúdo interativo ao movimento da cabeça; sem DoF
+Ree21,C08,N,P,P,regra,24 fps é especificação nominal da câmera 360°
+Zai21,C08,N,P,P,regra,70 Hz nominal do HMD
+Rub21,C08,N,P,N,regra,"75 Hz é amostragem do rastreador ocular, não taxa de quadros nem latência"
+Kah23,C03,P,N,N,critica,"crítica cruzada (texto aberto): rastreamento só citado de forma genérica na introdução, não para o sistema usado"
+Kah23,C13,P,N,N,critica,crítica cruzada: só plataforma segura para o consentimento; nenhuma proteção dos dados do estudo
+Gor23,C08,N,P,P,regra,90 Hz nominal do HMD
+Arn25,C13,P,R,R,regra,conformidade declarada com a lei dinamarquesa de proteção de dados
+Fre18,C14,P,N,P,critica,registro ISRCTN encontrado na crítica cruzada
+Don19,C03,P,N,P,citacao,leitor encontrou giroscópio e controle por olhar; rastreamento sem DoF
+Ben21,C03,P,N,N,critica,crítica cruzada confirmou ausência de rastreamento ou DoF
+Bre26,C13,P,R,R,regra,pseudonimização por códigos numéricos é procedimento específico
+Bot16,C14,P,N,P,critica,registro NCT encontrado na crítica cruzada
+Min18,C08,N,P,P,regra,60 Hz nominal do Oculus DK1
+Mil19,C13,N,P,N,critica,crítica cruzada: confidencialidade só como princípio ético na introdução
+Zim21,C03,P,N,P,critica,ARCore 1.10 e varredura de superfície: rastreamento sem DoF
+Zim21,C13,P,R,R,regra,armazenamento local de todos os dados declarado
+Jur24,C03,P,N,P,critica,reconstrução de superfícies 3D para ancorar a aranha (5.5): rastreamento sem DoF
+Guj19,C03,P,N,P,citacao,olhar em volta no consultório movendo a cabeça pelo HMD
+Kau20,C13,N,R,P,critica,conjunto anonimizado mínimo: menção genérica
+May22,C03,P,N,P,critica,estações-base como referência para headset e controles
+Don22,C03,P,N,P,critica,navegação por controle do olhar; exige giroscópio: rastreamento sem DoF
+Mes25,C08,N,P,P,regra,75 Hz nominal do Oculus DK2
+Mes25,C13,N,P,P,regra,dados não identificados sob solicitação: menção genérica
+Cal25,C14,P,N,P,critica,pré-registro AsPredicted encontrado na crítica cruzada
+Cze16,C03,P,R,P,regra,"6 DoF é da plataforma de movimento, não do rastreamento"
+Ale20,C13,N,P,P,regra,processamento anonimizado das entrevistas: menção genérica
+Mon24,C13,N,R,N,regra,"gravar PPG em CSV é formato de armazenamento, não proteção"
+Bei21,C13,N,P,P,regra,treino das crianças em confidencialidade: menção genérica
+Kim22,C13,N,P,N,regra,confidencialidade como vantagem do autotreino
+Ste22,C08,N,P,P,regra,90 Hz nominal do HTC Vive
+Fre26,C13,N,P,P,regra,dados desidentificados sob solicitação: menção genérica
+Ors25,C13,P,R,R,regra,restrição de compartilhamento pelo GDPR
+Bun25,C13,R,P,P,nao_resolvida,texto integral inacessível na releitura; adotado o código com trecho citado (menção genérica à privacidade); prioridade para conferência humana
+Mas19,C14,N,P,P,regra,manual disponível sob solicitação
+Ebr25,C13,N,P,P,regra,confidencialidade das informações garantida: menção genérica
+Ebr25,C14,N,P,P,regra,registro IRCT
+Shi17,C03,P,R,P,regra,"6 DoF é da plataforma de movimento, não do rastreamento"
+Shi17,C14,P,N,P,critica,"resumo: ClinicalTrials.gov NCT02990208, registro retrospectivo"
+Azi26,C14,N,P,P,regra,registro do ensaio
+Zam26,C13,N,R,P,regra,"conjunto anonimizado compartilhado: menção genérica, sem procedimento"
+Esp25,C13,R,N,R,critica,releitura: dados criptografados em banco por 5 anos e depois apagados
+Kam16,C13,N,P,N,regra,privacidade como vantagem da exposição em RV
+Mas19,C13,N,N(releitura R),P,releitura,repasse de dados anonimizados de não participantes: menção genérica

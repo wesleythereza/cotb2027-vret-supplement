@@ -1,0 +1,329 @@
+estudo,item,rodada,codigo_EIA,codigo_modelo_original,evidencia,fonte_do_texto
+Fre18,C01,amostra8_leitura1,P,R,"""delivered using a gaming personal computer"" (Procedures)",Undermind read_pdfs
+Fre18,C02,amostra8_leitura1,P,P,"""HTC Vive"" (Procedures)",Undermind read_pdfs
+Fre18,C03,amostra8_leitura1,P,P,"""head and hand VR trackers"" (Procedures)",Undermind read_pdfs
+Fre18,C04,amostra8_leitura1,R,R,"""ASUS GeForce GTX 1080 8GB graphics card"" (Procedures)",Undermind read_pdfs
+Fre18,C05,amostra8_leitura1,R,R,"""Unity3D (version 5.6.0f3)"" (Procedures)",Undermind read_pdfs
+Fre18,C06,amostra8_leitura1,N,R,no evidence.,Undermind read_pdfs
+Fre18,C07,amostra8_leitura1,R,R,"""voice recognition technology"" (Procedures)",Undermind read_pdfs
+Fre18,C08,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Fre18,C09,amostra8_leitura1,R,R,"""roughly six 30-min VR sessions...weighted towards the easiest tasks first...could decide to repeat tasks or move up"" (Procedures)",Undermind read_pdfs
+Fre18,C10,amostra8_leitura1,P,N,"""mean number of treatment sessions attended by these 47 participants was 4·66"" (Results)",Undermind read_pdfs
+Fre18,C11,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Fre18,C12,amostra8_leitura1,R,R,"""Simulator Sickness Questionnaire (SSQ)...No adverse events were reported"" (Methods; Results)",Undermind read_pdfs
+Fre18,C13,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Fre18,C14,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+Mil19,C01,amostra8_leitura1,R,R,"""mobile system""; ""rather than a laboratory setting"" (Hardware; Discussion)",Undermind read_pdfs
+Mil19,C02,amostra8_leitura1,P,P,"""Samsung Gear VR headset (Second Innovator Edition)"" (Hardware)",Undermind read_pdfs
+Mil19,C03,amostra8_leitura1,P,P,"""tracks head-rotation using internal sensors and gyroscopes"" (Hardware)",Undermind read_pdfs
+Mil19,C04,amostra8_leitura1,R,R,"""one of two Samsung smartphones (Note 4 or Galaxy S6)"" (Hardware)",Undermind read_pdfs
+Mil19,C05,amostra8_leitura1,P,P,"""The VRET application, called VIMSE"" (Software design)",Undermind read_pdfs
+Mil19,C06,amostra8_leitura1,R,R,"""computer generated three-dimensional environments""; ""a virtual therapist and spider expert""; ""delivering voiceover""",Undermind read_pdfs
+Mil19,C07,amostra8_leitura1,R,R,"""dedicated touchpad for interacting with virtual reality content"" (Hardware)",Undermind read_pdfs
+Mil19,C08,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Mil19,C09,amostra8_leitura1,R,R,"""roughly 3-hr time""; ""8 levels of increasingly realistic spiders""; ""full-control over how quickly they progressed""",Undermind read_pdfs
+Mil19,C10,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Mil19,C11,amostra8_leitura1,R,R,"""Igroup Presence Questionnaire (IPQ)"" (Measures)",Undermind read_pdfs
+Mil19,C12,amostra8_leitura1,P,P,"""could remove the headset at any time""; ""Escape button on the headset could be used to pause treatment""",Undermind read_pdfs
+Mil19,C13,amostra8_leitura1,P,N,"""safeguarding ethical standards such as confidentiality"" (Introduction)",Undermind read_pdfs
+Mil19,C14,amostra8_leitura1,R,R,"""released for commercial sale as ITSY-Spider Phobia Treatment Game for VR on the Samsung Gear VR store"" (Declaration of Interest)",Undermind read_pdfs
+Ben21,C01,amostra8_leitura1,R,R,"""stand-alone, smartphone-based VR exposure app""; ""home-treatment""",Undermind read_pdfs
+Ben21,C02,amostra8_leitura1,R,R,"""Google Daydream View version 2 VR headset ... 100-degrees stereoscopic view""",Undermind read_pdfs
+Ben21,C03,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+Ben21,C04,amostra8_leitura1,P,P,"""Samsung smartphones with a preinstalled Easy Heights app""",Undermind read_pdfs
+Ben21,C05,amostra8_leitura1,R,P,"""Google Street View (Version 2.0.0.257517656)"" (References, ref. 31)",Undermind read_pdfs
+Ben21,C06,amostra8_leitura1,R,R,"""360° panoramic photos ... accompanied by sounds characteristic to each VR scenario""",Undermind read_pdfs
+Ben21,C07,amostra8_leitura1,R,R,"""SUDS are given by the user via gaze selection""",Undermind read_pdfs
+Ben21,C08,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Ben21,C09,amostra8_leitura1,R,R,"""16 different height levels ... six times within 14 days ... SUDS are 3 or below for two consecutive ratings""",Undermind read_pdfs
+Ben21,C10,amostra8_leitura1,R,R,"""achieved levels, SUDS, date and time of Easy Heights app use were stored locally""",Undermind read_pdfs
+Ben21,C11,amostra8_leitura1,N,R,no evidence.,Undermind read_pdfs
+Ben21,C12,amostra8_leitura1,R,R,"""Simulator Sickness Questionnaire (SSQ)""; ""assessed for adverse events""",Undermind read_pdfs
+Ben21,C13,amostra8_leitura1,R,R,"""stored data were deidentified and only the experimenter was able to link the data ... to a specific participant""",Undermind read_pdfs
+Ben21,C14,amostra8_leitura1,P,P,"""software code is available ... upon reasonable request for academic purposes"" (Code availability)",Undermind read_pdfs
+Bot16,C01,amostra8_leitura1,P,P,"""The study took place at the Emotional Disorders Clinic at Jaume I University."" (Procedure)",Undermind read_pdfs
+Bot16,C02,amostra8_leitura1,R,R,"""AR 5DT HMD (head-mounted display) with a 800 x600 resolution and a high (40 degrees) fields of view""",Undermind read_pdfs
+Bot16,C03,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Bot16,C04,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Bot16,C05,amostra8_leitura1,N,P,no evidence,Undermind read_pdfs
+Bot16,C06,amostra8_leitura1,R,P,"""The system includes 3D spiders and cockroaches""",Undermind read_pdfs
+Bot16,C07,amostra8_leitura1,R,P,"""A participant interacting with the virtual cockroaches in her hands."" (Fig. 3 caption)",Undermind read_pdfs
+Bot16,C08,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Bot16,C09,amostra8_leitura1,P,P,"""one individual session lasting up to 3 hours"" (Treatment)",Undermind read_pdfs
+Bot16,C10,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Bot16,C11,amostra8_leitura1,P,R,"""Expectations and satisfaction regarding the exposure treatment (adapted from Borkovec and Nau, [65]).""",Undermind read_pdfs
+Bot16,C12,amostra8_leitura1,P,P,"""Some participants in both conditions reported feeling tired"" (Discussion)",Undermind read_pdfs
+Bot16,C13,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Bot16,C14,amostra8_leitura1,N,P,no evidence,Undermind read_pdfs
+May22,C01,amostra8_leitura1,P,R,"""The testing procedures were carried out in a separate room within the facilities of the hospital."" (Recruitment and Procedures)",Undermind read_pdfs
+May22,C02,amostra8_leitura1,P,P,"""an HTV VIVE Pro Eye headset"" (Recruitment and Procedures)",Undermind read_pdfs
+May22,C03,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+May22,C04,amostra8_leitura1,P,N,"""The hardware consisted of an HTV VIVE Pro Eye headset, 2 base stations, and 2 controllers.""",Undermind read_pdfs
+May22,C05,amostra8_leitura1,P,P,"""The app was developed by clinicians and technology experts in the context of the nationally funded project SELFPASS""",Undermind read_pdfs
+May22,C06,amostra8_leitura1,N,R,no evidence.,Undermind read_pdfs
+May22,C07,amostra8_leitura1,R,R,"""pointing at and clicking a number with their controller"" (Virtual Environment)",Undermind read_pdfs
+May22,C08,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+May22,C09,amostra8_leitura1,R,P,"""Five levels of difficulty with increasing 'claustrophobic' challenges ... 1 session of a duration of 60-90 minutes.""",Undermind read_pdfs
+May22,C10,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+May22,C11,amostra8_leitura1,R,R,"""Although the IPQ is a validated instrument"" (Measurements)",Undermind read_pdfs
+May22,C12,amostra8_leitura1,P,P,"""A red 'stop' button would immediately finish the level and lead to the main menu in the case of an emerging panic attack.""",Undermind read_pdfs
+May22,C13,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+May22,C14,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Kau20,C01,amostra8_leitura1,P,R,"""high-fidelity fixed base driving simulator""",Undermind read_pdfs
+Kau20,C02,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+Kau20,C03,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Kau20,C04,amostra8_leitura1,P,N,"""five image channels"" and ""four-channels sound system""",Undermind read_pdfs
+Kau20,C05,amostra8_leitura1,P,P,"""software SILAB""",Undermind read_pdfs
+Kau20,C06,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+Kau20,C07,amostra8_leitura1,P,R,"""practice handling the simulator vehicle (steering, accelerating and braking)""",Undermind read_pdfs
+Kau20,C08,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Kau20,C09,amostra8_leitura1,R,R,"""five exposure sessions""; ""individual anxiety hierarchy""; ""reduction of at least two points on this scale was required""",Undermind read_pdfs
+Kau20,C10,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Kau20,C11,amostra8_leitura1,N,P,no evidence.,Undermind read_pdfs
+Kau20,C12,amostra8_leitura1,P,P,"""Simulator sickness was assessed before and after each exposure session"" (Outcome measures)",Undermind read_pdfs
+Kau20,C13,amostra8_leitura1,R,N,"""S1 Dataset. Minimal anonymized data set."" (Supporting information)",Undermind read_pdfs
+Kau20,C14,amostra8_leitura1,N,N,no evidence.,Undermind read_pdfs
+Cal25,C01,amostra8_leitura1,P,R,"""were invited to an in-lab session"" (Methods-Procedure)",Undermind read_pdfs
+Cal25,C02,amostra8_leitura1,P,P,"""PICO G2 head-mounted display (HMD) VR headset""",Undermind read_pdfs
+Cal25,C03,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Cal25,C04,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Cal25,C05,amostra8_leitura1,P,P,"""The VR environment we used was developed by Amelia by XRHealth""",Undermind read_pdfs
+Cal25,C06,amostra8_leitura1,N,R,no evidence,Undermind read_pdfs
+Cal25,C07,amostra8_leitura1,P,N,"""participants were able to move through the VR scenario at their own pace""",Undermind read_pdfs
+Cal25,C08,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Cal25,C09,amostra8_leitura1,R,R,"""two identical self-paced VR exposures""; ""approximately ten minutes""; ""finger-prick blood test, an injection, a blood draw, and finally a longer""",Undermind read_pdfs
+Cal25,C10,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Cal25,C11,amostra8_leitura1,R,R,"""It is a validated questionnaire widely used to evaluate user experience with digital systems""",Undermind read_pdfs
+Cal25,C12,amostra8_leitura1,R,R,"""Simulator Sickness Questionnaire (SSQ)""; ""7 participants reported VR sickness""",Undermind read_pdfs
+Cal25,C13,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Cal25,C14,amostra8_leitura1,N,P,no evidence,Undermind read_pdfs
+Zai21,C01,amostra8_leitura1,N,P,no evidence,Undermind read_pdfs
+Zai21,C02,amostra8_leitura1,R,R,"""Pico Goblin VR headset ... 2560 x 1440-pixel resolution ... refresh rate of 70Hz, 92° field of view"" (Methods 1.6)",Undermind read_pdfs
+Zai21,C03,amostra8_leitura1,R,R,"""3 degrees of freedom"" (Methods 1.6)",Undermind read_pdfs
+Zai21,C04,amostra8_leitura1,P,N,"""operated wirelessly with a tablet"" (Methods 1.6)",Undermind read_pdfs
+Zai21,C05,amostra8_leitura1,P,P,"""cloud-based Dynamic Experience Engine (DEE)"" (Discussion)",Undermind read_pdfs
+Zai21,C06,amostra8_leitura1,R,R,"""360° stereoscopic views ... virtual therapist's instructions ... VR actors' verbal and non-verbal behaviors""",Undermind read_pdfs
+Zai21,C07,amostra8_leitura1,R,R,"""it had the ability to detect voice output""",Undermind read_pdfs
+Zai21,C08,amostra8_leitura1,P,N,"""a refresh rate of 70Hz"" (Methods 1.6)",Undermind read_pdfs
+Zai21,C09,amostra8_leitura1,R,R,"""scenes ... more anxiety-provoking as the VRE progressed""; ""1-8 exposure therapy sessions""; ""SUDS reduced by at least 50% across 3 consecutive trials""",Undermind read_pdfs
+Zai21,C10,amostra8_leitura1,P,P,"""completed a range from 3 to 55 scenes"" (Results 3.2)",Undermind read_pdfs
+Zai21,C11,amostra8_leitura1,R,R,"""The IPQ evidenced high internal consistency ... and construct validity"" (Methods 1.4)",Undermind read_pdfs
+Zai21,C12,amostra8_leitura1,R,P,"""16-item Simulator Sickness Questionnaire (SSQ) ... capped at 25-30 min to prevent cybersickness""",Undermind read_pdfs
+Zai21,C13,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Zai21,C14,amostra8_leitura1,N,N,no evidence,Undermind read_pdfs
+Fre18,C01,amostra8_critica_cruzada,P,R,"""delivered using a gaming personal computer""; ""Participants underwent the treatment in the office of Oxford VR"" (setting office)",Undermind read_pdfs
+Fre18,C06,amostra8_critica_cruzada,R,R,"""The virtual coach was animated using motion capture from an actor and voiced by the same person"" (Procedures)",Undermind read_pdfs
+Fre18,C10,amostra8_critica_cruzada,P,N,"""The mean number of treatment sessions attended by these 47 participants was 4·66"" (Results)",Undermind read_pdfs
+Fre18,C14,amostra8_critica_cruzada,P,P,"""This trial is registered with the ISRCTN registry, number ISRCTN11898283""",Undermind read_pdfs
+Mil19,C13,amostra8_critica_cruzada,N,N,no evidence,Undermind read_pdfs
+Ben21,C03,amostra8_critica_cruzada,N,P,no statement specifying degrees of freedom or tracking,Undermind read_pdfs
+Ben21,C05,amostra8_critica_cruzada,P,P,"""we used Easy Heights, a stand-alone smartphone-based VR height exposure app""",Undermind read_pdfs
+Ben21,C11,amostra8_critica_cruzada,N,R,"""a questionnaire on presence in VR and a VR app acceptability and usability scale"" (Methods-Procedures)",Undermind read_pdfs
+Bot16,C05,amostra8_critica_cruzada,P,P,"""Bodies and movements of the spiders and cockroaches were modelled using 3DStudio""",Undermind read_pdfs
+Bot16,C06,amostra8_critica_cruzada,R,P,"""The system includes 3D spiders and cockroaches""",Undermind read_pdfs
+Bot16,C07,amostra8_critica_cruzada,R,P,"""A participant interacting with the virtual cockroaches in her hands."" (Fig. 3 caption)",Undermind read_pdfs
+Bot16,C11,amostra8_critica_cruzada,P,R,"""Expectations and satisfaction regarding the exposure treatment (adapted from Borkovec and Nau)""",Undermind read_pdfs
+Bot16,C14,amostra8_critica_cruzada,P,P,"""Clinical Trials Registration Number: NCT01361074."" (Design)",Undermind read_pdfs
+May22,C01,amostra8_critica_cruzada,P,R,"""The testing procedures were carried out in a separate room within the facilities of the hospital.""",Undermind read_pdfs
+May22,C03,amostra8_critica_cruzada,P,P,"""The 2 base stations were set up in the corners of the room to serve as reference points for the headset and controllers.""",Undermind read_pdfs
+May22,C04,amostra8_critica_cruzada,N,N,no PC/GPU or phone model stated,Undermind read_pdfs
+May22,C06,amostra8_critica_cruzada,N,R,"virtual elevator scene and virtual passengers, but 3D/360 type not specified",Undermind read_pdfs
+May22,C09,amostra8_critica_cruzada,P,P,"""Five levels of difficulty with increasing 'claustrophobic' challenges""; ""1 session of a duration of 60-90 minutes.""",Undermind read_pdfs
+Kau20,C01,amostra8_critica_cruzada,P,R,"""VRET sessions were conducted in the high-fidelity fixed base driving simulator of the Würzburg Institute for Traffic Sciences""",Undermind read_pdfs
+Kau20,C02,amostra8_critica_cruzada,N,P,no HMD/display make or model reported,Undermind read_pdfs
+Kau20,C04,amostra8_critica_cruzada,P,N,"""The visual system comprises five image channels that provide a view of 300° horizontally and 47° vertically""",Undermind read_pdfs
+Kau20,C06,amostra8_critica_cruzada,P,P,"""The driving scenarios were specifically designed for this study and tailored to the patients' individual anxiety hierarchy.""",Undermind read_pdfs
+Kau20,C07,amostra8_critica_cruzada,R,R,"""to practice handling the simulator vehicle (steering, accelerating and braking).""",Undermind read_pdfs
+Kau20,C11,amostra8_critica_cruzada,N,P,no evidence that the evaluation questionnaire was validated or adapted,Undermind read_pdfs
+Kau20,C13,amostra8_critica_cruzada,P,N,"""S1 Dataset. Minimal anonymized data set."" (Data Availability)",Undermind read_pdfs
+Cal25,C01,amostra8_critica_cruzada,R,R,"""in-lab session""; ""PICO G2 head-mounted display (HMD) VR headset""",Undermind read_pdfs
+Cal25,C06,amostra8_critica_cruzada,N,R,no explicit 3D/360 content type,Undermind read_pdfs
+Cal25,C07,amostra8_critica_cruzada,N,N,no input method named,Undermind read_pdfs
+Cal25,C14,amostra8_critica_cruzada,P,P,"""This study was preregistered (https://aspredicted.org/ykc7-62nr.pdf)""",Undermind read_pdfs
+Zai21,C01,amostra8_critica_cruzada,P,P,"""on a Pico Goblin VR headset""; ""sessions held in a clinical psychology lab twice a week""",Undermind read_pdfs
+Zai21,C04,amostra8_critica_cruzada,P,N,"""operated wirelessly with a tablet""",Undermind read_pdfs
+Zai21,C08,amostra8_critica_cruzada,P,N,"""a refresh rate of 70Hz"" (Section 1.6)",Undermind read_pdfs
+Zai21,C12,amostra8_critica_cruzada,R,P,"""16-item SSQ""; ""capped at 25-30 min to prevent cybersickness""",Undermind read_pdfs
+Bou17,C03,auditoria4_leitura1,P,P,"""an eMagin z800 head-mounted display and an InterSense Inertia Cube motion tracker"" (In virtuo exposure)",Undermind read_pdfs
+Bou17,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Bou17,C13,auditoria4_leitura1,P,N,"""allowing for complete confidentiality"" (Introduction)",Undermind read_pdfs
+Bou17,C14,auditoria4_leitura1,P,P,"""The trial was registered with ISRCTN: 99747069."" (Method)",Undermind read_pdfs
+Rub21,C03,auditoria4_leitura1,P,P,"""A HiBall motion-tracking system (3rdTech) was used to track head movements."" (Materials)",Undermind read_pdfs
+Rub21,C08,auditoria4_leitura1,P,N,"""upgraded with an SMI eyetracker to provide high-resolution eye tracking at a sampling rate of 75 Hz."" (Materials)",Undermind read_pdfs
+Rub21,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Rub21,C14,auditoria4_leitura1,R,R,"""Data and syntax are available at https://osf.io/un92m/."" (Data Analysis Plan)",Undermind read_pdfs
+Kah23,C03,auditoria4_leitura1,N,P,no evidence (terms found: none),Undermind read_pdfs
+Kah23,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Kah23,C13,auditoria4_leitura1,N,P,no evidence (terms found: none),Undermind read_pdfs
+Kah23,C14,auditoria4_leitura1,P,P,"""was registered at Clinicaltrials.gov (NCT04396392)"" (Methods 2.1)",Undermind read_pdfs
+Pre24,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Pre24,C08,auditoria4_leitura1,N,N,no evidence (Hz only physiological sampling),Undermind read_pdfs
+Pre24,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Pre24,C14,auditoria4_leitura1,N,N,"no evidence (Unity cited as software, not study code)",Undermind read_pdfs
+Arn25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Arn25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Arn25,C13,auditoria4_leitura1,R,P,"""The trial's anonymized data will be made available upon reasonable request and in compliance with the Danish Data Protection Act."" (Data Availability)",Undermind read_pdfs
+Arn25,C14,auditoria4_leitura1,P,P,"""Materials related to the interventions, including the treatment manual, will also be available upon reasonable request."" (Data Availability)",Undermind read_pdfs
+Guo25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Guo25,C08,auditoria4_leitura1,N,N,"no evidence (terms found: Hz, ms)",Undermind read_pdfs
+Guo25,C13,auditoria4_leitura1,P,P,"""while protecting patients' privacy"" (Introduction)",Undermind read_pdfs
+Guo25,C14,auditoria4_leitura1,N,N,"no evidence (""upon request"" for data, not software)",Undermind read_pdfs
+Bre26,C03,auditoria4_leitura1,P,P,"""low-latency motion tracking through embedded accelerometers and gyroscopes that precisely mirrored head movements in virtual space."" (Study intervention)",Undermind read_pdfs
+Bre26,C08,auditoria4_leitura1,N,N,no evidence (terms found: latency),Undermind read_pdfs
+Bre26,C13,auditoria4_leitura1,R,P,"""study population was initially anonymized by encoding participants with numerical identifiers."" (Study intervention)",Undermind read_pdfs
+Bre26,C14,auditoria4_leitura1,P,P,"""registered in the Iranian Registry of Clinical Trials (IRCT20200619047830N1)."" (Ethics)",Undermind read_pdfs
+Jur24,C03,auditoria4_leitura1,N,P,no evidence (terms found: none),Undermind read_pdfs
+Jur24,C08,auditoria4_leitura1,N,N,no evidence (terms found: Hz),Undermind read_pdfs
+Jur24,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Jur24,C14,auditoria4_leitura1,R,R,"""The program of this AR app was uploaded to GitHub."" (5.5 AR device)",Undermind read_pdfs
+Don22,C03,auditoria4_leitura1,N,P,no evidence (terms found: none),Undermind read_pdfs
+Don22,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Don22,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Don22,C14,auditoria4_leitura1,R,R,"""The VR-CBT app is available in Google Play (for Android devices) and the App Store (for Apple smartphones) for about $10."" (Intervention)",Undermind read_pdfs
+Ale20,C03,auditoria4_leitura1,P,P,"""could move around in a tracking space of approx. 2x3 m"" (Section 5)",Undermind read_pdfs
+Ale20,C08,auditoria4_leitura1,N,N,no evidence (terms found: frame rate),Undermind read_pdfs
+Ale20,C13,auditoria4_leitura1,P,N,"""anonymized further processing of data gathered throughout the interview"" (Section 3.3)",Undermind read_pdfs
+Ale20,C14,auditoria4_leitura1,N,N,"no evidence (terms found: Unity, OSF, code)",Undermind read_pdfs
+Shi17,C03,auditoria4_leitura1,R,P,"""a chair on a 6° of freedom motion platform"" (Apparatus)",Undermind read_pdfs
+Shi17,C08,auditoria4_leitura1,P,P,"""The HMD refreshing rate was 60 Hz, the VR content and tracking latencies were in the millisecond range (<5 ms)"" (Apparatus)",Undermind read_pdfs
+Shi17,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Shi17,C14,auditoria4_leitura1,N,P,"no evidence (terms found: ClinicalTrials.gov, available from)",Undermind read_pdfs
+Mas19,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Mas19,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Mas19,C13,auditoria4_leitura1,N,N,no evidence (terms found: anonymised),Undermind read_pdfs
+Mas19,C14,auditoria4_leitura1,P,N,"""The manual for the treatment is copyrighted and is available on request from the corresponding author."" (Treatment)",Undermind read_pdfs
+Alv21,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Alv21,C08,auditoria4_leitura1,N,N,no evidence (ms in fMRI parameters only),Undermind read_pdfs
+Alv21,C13,auditoria4_leitura1,N,N,no evidence (only ethics approval and consent),Undermind read_pdfs
+Alv21,C14,auditoria4_leitura1,N,N,no evidence,Undermind read_pdfs
+Bei21,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Bei21,C08,auditoria4_leitura1,N,N,no evidence (behavioural response latency only),Undermind read_pdfs
+Bei21,C13,auditoria4_leitura1,P,N,"""Children received age-appropriate training in study procedures and confidentiality."" (Assessment)",Undermind read_pdfs
+Bei21,C14,auditoria4_leitura1,N,N,no evidence (terms found: app),Undermind read_pdfs
+Maj21,C03,auditoria4_leitura1,P,P,"""These two boxes are placed at the corners of the VR environment to track the smallest motions of the user."" (3.2.2)",Undermind read_pdfs
+Maj21,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Maj21,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Maj21,C14,auditoria4_leitura1,N,N,no evidence (code = ethics approval code),Undermind read_pdfs
+Wec21,C03,auditoria4_leitura1,P,P,"""an eye tracker (SMI, Teltow, Germany) integrated into the HMD was used"" (Methods, Eye Tracking)",Undermind read_pdfs
+Wec21,C08,auditoria4_leitura1,N,N,no evidence (terms found: Hz),Undermind read_pdfs
+Wec21,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Wec21,C14,auditoria4_leitura1,N,N,no evidence (terms found: available at),Undermind read_pdfs
+Kim22,C03,auditoria4_leitura1,N,N,no evidence (head motion correction = MRI),Undermind read_pdfs
+Kim22,C08,auditoria4_leitura1,N,N,no evidence (ms in MRI parameters only),Undermind read_pdfs
+Kim22,C13,auditoria4_leitura1,P,N,"""this form of self-training has advantages in patient accessibility and confidentiality unlike the traditional CBT"" (Introduction)",Undermind read_pdfs
+Kim22,C14,auditoria4_leitura1,N,N,"no evidence (sample video, supplementary, data by request)",Undermind read_pdfs
+Ste22,C03,auditoria4_leitura1,R,R,"""HTC VIVE VR goggles with 6 degrees of freedom (6-DOF)"" (2.3 Treatment)",Undermind read_pdfs
+Ste22,C08,auditoria4_leitura1,P,N,"""a refresh frequency of 90 Hz"" (2.3 Treatment)",Undermind read_pdfs
+Ste22,C13,auditoria4_leitura1,N,N,no evidence (terms found: available; upon request),Undermind read_pdfs
+Ste22,C14,auditoria4_leitura1,P,P,"""The study was preregistered at clinicaltrial.gov under number NCT03895957"" (2. Design)",Undermind read_pdfs
+Mor22,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Mor22,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Mor22,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Mor22,C14,auditoria4_leitura1,P,P,"""The study was registered at clinicaltrials.gov (NCT03900559) on April 9, 2019."" (Methods 2.1)",Undermind read_pdfs
+Fai24,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Fai24,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Fai24,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Fai24,C14,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Ors25,C03,auditoria4_leitura1,R,R,"""the tracking capabilities are 3-DOF (built-in)."" (2.3.1 Interventions)",Undermind read_pdfs
+Ors25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Ors25,C13,auditoria4_leitura1,R,P,"""data sharing is restricted according to the General Data Protection Regulation (GDPR) in the European Union (EU)."" (Data availability)",Undermind read_pdfs
+Ors25,C14,auditoria4_leitura1,P,P,"""the study was preregistered at ClinicalTrials.org"" (4.1)",Undermind read_pdfs
+Bun25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Bun25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Bun25,C13,auditoria4_leitura1,P,R,"""There is justifiable concern about user privacy with consumer devices such as the Meta Quest 2."" (Limitations)",Undermind read_pdfs
+Bun25,C14,auditoria4_leitura1,P,P,"""ClinicalTrials.gov NCT06302868"" (Trial Registration)",Undermind read_pdfs
+Kan25,C03,auditoria4_leitura1,P,P,"""Participants actively engaged by navigating virtual environments through head movements"" (Procedure)",Undermind read_pdfs
+Kan25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Kan25,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Kan25,C14,auditoria4_leitura1,P,P,"""registered on the ISRCTN website on May 10, 2023."" (Methods)",Undermind read_pdfs
+Ebr25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Ebr25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Ebr25,C13,auditoria4_leitura1,P,N,"""confidentiality of information was provided"" (Data execution and analysis method)",Undermind read_pdfs
+Ebr25,C14,auditoria4_leitura1,P,N,"""IRCT registration number: IRCT20230105057057N1"" (Materials and methods)",Undermind read_pdfs
+Pla25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Pla25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Pla25,C13,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Pla25,C14,auditoria4_leitura1,P,P,"""prospectively registered in the ISCRTN registry for clinical trials (ISRCTN10661970)"" (Trial preregistration)",Undermind read_pdfs
+Esp25,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Esp25,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Esp25,C13,auditoria4_leitura1,N,R,"no evidence (terms found: encrypted, confidentiality; not VR/app-specific)",Undermind read_pdfs
+Esp25,C14,auditoria4_leitura1,N,N,no evidence (terms found: available at),Undermind read_pdfs
+Fre26,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Fre26,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Fre26,C13,auditoria4_leitura1,P,N,"""De-identified participant data will be available in anonymised form from the corresponding author (DF) on reasonable request"" (Data sharing)",Undermind read_pdfs
+Fre26,C14,auditoria4_leitura1,P,P,"""The RCT was prospectively registered on 6th August, 2024 (ISRCTN74002253)."" (Methods)",Undermind read_pdfs
+Azi26,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Azi26,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Azi26,C13,auditoria4_leitura1,N,N,no evidence (no privacy/security procedure stated),Undermind read_pdfs
+Azi26,C14,auditoria4_leitura1,P,N,"""Trial Registration: ClinicalTrials.gov identifier: IRCT20210213050343N2"" (Abstract)",Undermind read_pdfs
+Zam26,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Zam26,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),Undermind read_pdfs
+Zam26,C13,auditoria4_leitura1,R,N,"""participant-level data without identifying information, i.e., anonymized dataset and codebook"" (Data availability)",Undermind read_pdfs
+Zam26,C14,auditoria4_leitura1,P,P,"""Other intervention-related materials, including task instructions and record forms, will be made available upon request."" (Data availability)",Undermind read_pdfs
+Kam16,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),WebFetch (versão em acesso aberto)
+Kam16,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),WebFetch (versão em acesso aberto)
+Kam16,C13,auditoria4_leitura1,P,N,"""assures participants' privacy throughout exposure exercises"" (Discussion) [WebFetch reader]",WebFetch (versão em acesso aberto)
+Kam16,C14,auditoria4_leitura1,P,P,"""registered (NCT01746667; www.clinicaltrials.gov)"" (1.3 Procedure)",WebFetch (versão em acesso aberto)
+Don19,C03,auditoria4_leitura1,N,P,"no evidence (terms found: gyroscope, gaze control)",WebFetch (versão em acesso aberto)
+Don19,C08,auditoria4_leitura1,N,N,no evidence,WebFetch (versão em acesso aberto)
+Don19,C13,auditoria4_leitura1,N,N,"no evidence (data sharing statement, ethics committee only)",WebFetch (versão em acesso aberto)
+Don19,C14,auditoria4_leitura1,P,P,"""Trialregister.nl identifier: NTR6442"" (Abstract) [WebFetch reader, PMC6583672]",WebFetch (versão em acesso aberto)
+Zim21,C03,auditoria4_leitura1,N,P,no evidence,WebFetch (versão em acesso aberto)
+Zim21,C08,auditoria4_leitura1,N,N,no evidence,WebFetch (versão em acesso aberto)
+Zim21,C13,auditoria4_leitura1,R,P,"""all data was stored locally"" (2.4 Intervention) [WebFetch reader, repositório institucional]",WebFetch (versão em acesso aberto)
+Zim21,C14,auditoria4_leitura1,P,P,"""are available on request from the corresponding author"" (Data availability)",WebFetch (versão em acesso aberto)
+Gor23,C03,auditoria4_leitura1,N,N,no evidence (terms found: none),WebFetch (versão em acesso aberto)
+Gor23,C08,auditoria4_leitura1,P,N,"""It has a resolution of 2880 x 1600 (615 PPI), with a 90 Hz refresh rate"" (2.4 Technical equipment)",WebFetch (versão em acesso aberto)
+Gor23,C13,auditoria4_leitura1,N,N,"no evidence (ethics approval, consent only)",WebFetch (versão em acesso aberto)
+Gor23,C14,auditoria4_leitura1,N,N,no evidence (terms found: none),WebFetch (versão em acesso aberto)
+Mon24,C03,auditoria4_leitura1,P,P,"""tracking will need to be reprogrammed (as with our system)"" (6.3.3)",WebFetch (versão em acesso aberto)
+Mon24,C08,auditoria4_leitura1,N,N,"no evidence (Hz, ms only filter cut-offs and HRV)",WebFetch (versão em acesso aberto)
+Mon24,C13,auditoria4_leitura1,R,N,"""Participants' PPG signal data, measured during the procedure, was stored in a .CSV file for later analysis."" (4.2)",WebFetch (versão em acesso aberto)
+Mon24,C14,auditoria4_leitura1,N,N,no evidence,WebFetch (versão em acesso aberto)
+Lin19,C03,auditoria4_leitura1,N,P,no evidence (eye trackers only in Introduction; gyroscope as phone requirement),subagente isolado (texto local; Min18 e Far21 por OCR)
+Lin19,C08,auditoria4_leitura1,N,N,no evidence (terms found: none),subagente isolado (texto local; Min18 e Far21 por OCR)
+Lin19,C13,auditoria4_leitura1,N,N,no evidence (ethical approval only),subagente isolado (texto local; Min18 e Far21 por OCR)
+Lin19,C14,auditoria4_leitura1,R,R,"""An off-the-shelf application (VirtualSpeech), available on both the Google Play (formerly Android Market) and Apple App store digital distribution platforms, was used"" (Methods, VR equipment)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Ree21,C03,auditoria4_leitura1,N,N,no evidence (Samsung Gear VR only),subagente isolado (texto local; Min18 e Far21 por OCR)
+Ree21,C08,auditoria4_leitura1,P,N,"""real 4k video capabilities with a maximum resolution of 4096 x 2048 (24fps)"" (2.4.2) [camera nominal spec]",subagente isolado (texto local; Min18 e Far21 por OCR)
+Ree21,C13,auditoria4_leitura1,N,N,no evidence (confidentiality as therapy advantage; ethics),subagente isolado (texto local; Min18 e Far21 por OCR)
+Ree21,C14,auditoria4_leitura1,P,P,"""was pre-registered at the Open Science Framework (http://osf.io/zbxa4/)"" (2.2)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Roe23,C03,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Roe23,C08,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Roe23,C13,auditoria4_leitura1,N,N,"no evidence (ethics approval, consent only)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Roe23,C14,auditoria4_leitura1,P,P,"""The study protocol was preregistered at ClinicalTrials.gov (ID: NCT03208400)."" (Statement of Ethics)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Lac23,C03,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Lac23,C08,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Lac23,C13,auditoria4_leitura1,N,N,"no evidence (ethics approval, consent)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Lac23,C14,auditoria4_leitura1,P,P,"""Study was registered at clinicaltrials.gov NCT04909177 and UTN: U1111-1261-819"" (2.4.6) [app www.ovrcome.io named, availability not stated]",subagente isolado (texto local; Min18 e Far21 por OCR)
+Cze16,C03,auditoria4_leitura1,R,P,"""The platform can be moved (rotations and translations—6 degrees of freedom) in various velocities and inclinations"" (Fig. 1 legend) [motion platform]",subagente isolado (texto local; Min18 e Far21 por OCR)
+Cze16,C08,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Cze16,C13,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Cze16,C14,auditoria4_leitura1,N,N,no evidence (D-Flow commercial software),subagente isolado (texto local; Min18 e Far21 por OCR)
+Ant20,C03,auditoria4_leitura1,N,N,no evidence (tracking only in related work),subagente isolado (texto local; Min18 e Far21 por OCR)
+Ant20,C08,auditoria4_leitura1,N,N,"no evidence (ms timestamps for GSR sync, not latency)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Ant20,C13,auditoria4_leitura1,N,N,"no evidence (user file with name, age, gender; no protection procedure)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Ant20,C14,auditoria4_leitura1,N,N,"no evidence (Unity, C#, no availability statement)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Mes25,C03,auditoria4_leitura1,R,R,"""6-degrees-of-freedom (6DoF) positional tracking via an external infrared camera"" (2.2)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Mes25,C08,auditoria4_leitura1,P,N,"""low-persistence OLED screen (960 x 1080 pixels per eye, 75 Hz)"" (2.2)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Mes25,C13,auditoria4_leitura1,P,N,"""SPSS syntax and unidentified data are available upon request."" (2.3)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Mes25,C14,auditoria4_leitura1,P,P,"""pre-registered with the Brazilian Registry of Clinical Trials (ReBEC) ... RBR-7fqyyd"" (2.2)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Jia20,C03,auditoria4_leitura1,P,P,"""The Gear VR headset provides an immersive VR experience through motion tracking and sound experiences."" (2.7.1.2)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Jia20,C08,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Jia20,C13,auditoria4_leitura1,N,N,"no evidence (ethics, consent)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Jia20,C14,auditoria4_leitura1,P,P,"""registered with the Australian and New Zealand Clinical Trials Registry (Trial ID ACTRN12617001096347)"" (Methods)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Guj19,C03,auditoria4_leitura1,N,P,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Guj19,C08,auditoria4_leitura1,N,N,no evidence (4.0 GHz CPU),subagente isolado (texto local; Min18 e Far21 por OCR)
+Guj19,C13,auditoria4_leitura1,N,N,no evidence (analyst blinded to identifiers; borderline),subagente isolado (texto local; Min18 e Far21 por OCR)
+Guj19,C14,auditoria4_leitura1,P,P,"""registered in the trial registry ISRCTN (Identifier: ISRCTN25824611)"" (2.1)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Min18,C03,auditoria4_leitura1,R,R,"""The Oculus Rift DK1 uses a 3 degree of freedom head tracker (3-DOF)"" (Methods) [authors: head tracking not used]",subagente isolado (texto local; Min18 e Far21 por OCR)
+Min18,C08,auditoria4_leitura1,P,N,"""a refresh rate of 60 Hz and a Field of View 110°"" (Methods, nominal)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Min18,C13,auditoria4_leitura1,N,N,no evidence (consent only),subagente isolado (texto local; Min18 e Far21 por OCR)
+Min18,C14,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Far21,C03,auditoria4_leitura1,N,N,"no evidence (360 headset look around, no DoF)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Far21,C08,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Far21,C13,auditoria4_leitura1,N,N,"no evidence (ethics, consent)",subagente isolado (texto local; Min18 e Far21 por OCR)
+Far21,C14,auditoria4_leitura1,N,N,no evidence,subagente isolado (texto local; Min18 e Far21 por OCR)
+Esp25,C13,auditoria4_releitura_v1.1,R,R,"""...protection as encrypted data in a database for a period of 5 years, after which they will be deleted. Due to ethical, confidentiality, and legal considerations, these data are not available to be shared"" (Availability of Data and Materials) [re-check v1.1]",Undermind read_pdfs
+Mas19,C13,auditoria4_releitura_v1.1,R,N,"""When families were approached but chose not to participate, ethical permission was granted to pass the following anonymised data to the research team: CGAS score, age, gender..."" (Process Measures) [re-check v1.1]",Undermind read_pdfs
+Cha25,C01-C14,E60_codificacao_unica,ver codificacao_checklist.csv,(sem codificação original),"texto em acesso aberto (Karger, CC BY-NC)",WebFetch
