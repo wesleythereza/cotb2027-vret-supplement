@@ -1,0 +1,36 @@
+cite,ID,C13_codigo_vigente,C13_releitura_v1_1,muda,evidencia,fonte
+Zai21,E05,N,N,não,"none found (only: ""Supplementary data to this article can be found online"")",Undermind
+Rub21,E06,N,N,não,"""Data and syntax are available at https://osf.io/un92m/."" (p. 15) — compartilhamento, não proteção",Undermind
+Pre24,E09,N,N,não,"""The raw data presented in the study are publicly available."" (p. 14) — compartilhamento, não proteção",Undermind
+Fre18,E11,N,N,não,none found,Undermind
+Ben21,E13,R,R,não,"""stored locally for later analysis""; ""The stored data were deidentified and only the experimenter was able to link the data on a smartphone to a specific participant."" (p. 6)",Undermind
+Guo25,E14,P,P,não,"""The data are not publicly available due to privacy or ethical restrictions."" (p. 8)",Undermind
+Bot16,E16,N,N,não,"confidencialidade citada só como limite da exposição in vivo (p. 2); ""All relevant data are within the paper"" (p. 1)",Undermind
+Jur24,E21,N,N,não,"""will be made available by the authors, without undue reservation"" (p. 11)",Undermind
+May22,E26,N,N,não,"none found (só aprovação ética e consentimento, p. 4)",Undermind
+Don22,E28,N,N,não,"none found (questionários online em Survalyzer, sem armazenamento descrito, p. 3)",Undermind
+Cal25,E30,N,N,não,"""will be made available by the authors, without undue reservation"" (p. 13)",Undermind
+Alv21,,N,N,não,"""participants were assigned a correlative numerical code"" (p. 3) — código de randomização, não pseudonimização de dados declarada; caso limítrofe",Undermind
+Ste22,,N,N,não,"""made available by the authors upon request while following the institutional regulations"" (p. 15) — ""a pedido"" sem menção a privacidade; caso limítrofe",Undermind
+Kan25,,N,N,não,"""Data is provided within the manuscript or supplementary information files."" (p. 11)",Undermind
+Shi17,,N,N,não,"""available from the corresponding author on reasonable request"" (p. 9)",Undermind
+Maj21,,N,N,não,none found,Undermind
+Azi26,,N,N,não,dados públicos no OSF (p. 10),Undermind
+Wec21,,N,N,não,"""will be made available by the authors, without undue reservation"" (p. 18)",Undermind
+Fai24,,N,N,não,none found,Undermind
+Pla25,,N,N,não,dados a pedido e em repositório figshare (p. 12),Undermind
+Mor22,,N,N,não,none found,Undermind
+Gor23,E08,N,N,não,none found (só aprovação ética),acesso web (versão em acesso aberto)
+Don19,E12,N,N,não,"none found (""Data Sharing Statement: See Supplement 3"")",acesso web (PMC)
+Cze16,E31,N,N,não,none found,acesso web (versão em acesso aberto)
+Cha25,E60,P,P,não,Data Availability Statement: dados não públicos por conterem informação que poderia comprometer a privacidade dos participantes; a pedido,acesso web (página da editora)
+Far21,E22,N,N,não,none found (resumo de congresso de 1 página),Undermind
+Lin19,E03,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Ree21,E04,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Min18,E17,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Roe23,E20,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Guj19,E23,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Jia20,E25,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Lac23,E27,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Mes25,E29,P,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,
+Ant20,E32,N,SEM_TEXTO,não,texto integral não acessível nesta rodada; mantido o código original,

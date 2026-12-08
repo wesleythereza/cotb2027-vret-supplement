@@ -25,7 +25,7 @@
    - **C13:** confidencialidade citada como vantagem da RV não é proteção de dados.
 5. **Crítica cruzada (Khan 2025).** Nos itens discordantes, o leitor recebe os dois códigos e relê o texto em busca de evidência para qualquer um deles.
 6. **Adjudicação.** As divergências que persistem são decididas pela regra, com base no trecho citado, pelo modelo coordenador. São adjudicação automatizada e formam a lista prioritária para conferência humana (`adjudicacao_*.csv`).
-7. **Revisão do enunciado.** Na v1.1, o enunciado de C13 passou de "dados do aplicativo de RV" para "dados do estudo", alinhando-o à regra do checklist. Os estudos já lidos com termos-âncora de C13 foram relidos (Esp25 e Mas19).
+7. **Revisão do enunciado.** Na v1.1, o enunciado de C13 passou de "dados do aplicativo de RV" para "dados do estudo", alinhando-o à regra do checklist. Os estudos já lidos com termos-âncora de C13 foram relidos (Esp25 e Mas19). Em 08/12/2026 (v11), C13 foi relido com o enunciado revisado (Claude Opus 5.5, texto integral) nos 26 textos que não tinham passado por ele nem pela dupla conferência. Nenhum código mudou. Com os 19 da dupla conferência, são 45 de 54 textos relidos com o enunciado revisado; os 9 sem texto acessível (Lin19, Ree21, Min18, Roe23, Guj19, Jia20, Lac23, Mes25, Ant20) mantêm o código original (`releitura_C13_enunciado_v1.1.csv`).
 
 ## Escopo executado
 - **Amostra de 8 estudos** (Fre18, Mil19, Ben21, Bot16, May22, Kau20, Cal25, Zai21): 14 itens, 112 decisões.
