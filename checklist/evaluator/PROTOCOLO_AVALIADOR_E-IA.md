@@ -32,7 +32,7 @@
 - **Auditoria de C03, C08, C13 e C14** nos 53 textos integrais (212 decisões) e no estudo E60, cujo texto integral foi obtido em acesso aberto nesta rodada.
 
 Os resultados estão em `eia_resultados.csv`, `adjudicacao_amostra8.csv` e `adjudicacao_C03_C08_C13_C14.csv`.
-- **Dupla conferência por IA (v9, 08/12/2026)** dos 45 códigos adjudicados de C03/C08/C13/C14 (44 divergências + Mas19 C13). Passagem 1: Claude Opus 5.5, com releitura do texto integral e acesso aos códigos adjudicados. Passagem 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), outro modelo, cego aos códigos e à passagem 1. Nos 39 códigos com texto nas duas passagens, a concordância foi de 94,9% (κ = 0,90). As 2 discordâncias foram resolvidas pela regra (Claude Opus 5.5), e 6 códigos mudaram. Os 6 códigos sem texto acessível mantêm a adjudicação. Detalhes em `dupla_conferencia_IA.csv`.
+- **Dupla conferência por IA (v9, 08/12/2026)** dos 45 códigos adjudicados de C03/C08/C13/C14 (44 divergências + Mas19 C13). Passagem 1: Claude Opus 5.5, com releitura do texto integral e acesso aos códigos adjudicados. Passagem 2: Claude Sonnet 5.5 (`claude-sonnet-5-5`), outro modelo, cego aos códigos e à passagem 1. Nos 39 códigos com texto nas duas passagens, a concordância foi de 94,9% (κ = 0,90). As 2 discordâncias foram resolvidas pela regra (Claude Opus 5.5), e 6 códigos mudaram. Os 6 códigos sem texto acessível mantêm a adjudicação. Detalhes em `dupla_conferencia_IA.csv`; enunciados em `prompts/`.
 
 ## Limite
 O E-IA e a dupla conferência por IA reduzem erros de omissão e de aplicação das regras, mas **não substituem** a dupla codificação humana. A validação humana (κ entre avaliadores humanos) continua como trabalho futuro declarado no artigo.
