@@ -1,6 +1,6 @@
 # Protocolo do avaliador automatizado E-IA (v1.1)
 
-**O que é.** O E-IA é um avaliador automatizado por modelo de linguagem. Ele audita, no texto integral, a codificação do checklist de relato técnico (C01–C14). **Não é um avaliador humano.** A concordância medida entre o E-IA e o modelo que fez a codificação original é concordância entre dois sistemas automatizados, não confiabilidade entre avaliadores humanos.
+**O que é.** O E-IA é um avaliador automatizado por modelo de linguagem. **Modelos:** codificação original, releitura em instâncias novas (subagentes) e adjudicação feitas com Claude Opus 5.5 (Anthropic, `claude-opus-5-5`); leitores de texto integral do Undermind e do WebFetch, cujos modelos não são divulgados pelos fornecedores. Por usar o mesmo modelo da codificação original, o E-IA **não é independente** dela. Ele audita, no texto integral, a codificação do checklist de relato técnico (C01–C14). **Não é um avaliador humano.** A concordância medida entre o E-IA e o modelo que fez a codificação original é concordância entre dois sistemas automatizados, não confiabilidade entre avaliadores humanos.
 
 ## Base na literatura
 
@@ -13,7 +13,7 @@
 
 ## Regras do avaliador
 
-1. **Leitor independente.** Cada estudo é lido por uma instância nova, sem acesso à codificação original.
+1. **Leitor cego aos códigos.** Cada estudo é lido por uma instância nova, sem acesso à codificação original.
    - Para PDFs indexados, usou-se o leitor de texto integral do Undermind.
    - Para textos locais, um subagente isolado, proibido de abrir os arquivos de codificação.
    - Para versões em acesso aberto, o leitor do WebFetch.
